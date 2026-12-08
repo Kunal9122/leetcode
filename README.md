@@ -157,6 +157,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Kunal9122/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0143-reorder-list](https://github.com/Kunal9122/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0567-permutation-in-string](https://github.com/Kunal9122/leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Kunal9122/leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -217,6 +218,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Kunal9122/leetcode/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Kunal9122/leetcode/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0143-reorder-list](https://github.com/Kunal9122/leetcode/tree/main/0143-reorder-list/) | Medium |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Kunal9122/leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
