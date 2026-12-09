@@ -71,6 +71,7 @@
 | [0072-edit-distance](https://github.com/Kunal9122/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0079-word-search](https://github.com/Kunal9122/leetcode/tree/main/0079-word-search/) | Medium |
 | [0091-decode-ways](https://github.com/Kunal9122/leetcode/tree/main/0091-decode-ways/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/Kunal9122/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Kunal9122/leetcode/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Kunal9122/leetcode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/Kunal9122/leetcode/tree/main/0567-permutation-in-string/) | Medium |
@@ -156,6 +157,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Kunal9122/leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Kunal9122/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0143-reorder-list](https://github.com/Kunal9122/leetcode/tree/main/0143-reorder-list/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/Kunal9122/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/Kunal9122/leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Kunal9122/leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Dynamic Programming
