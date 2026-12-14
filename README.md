@@ -201,6 +201,7 @@
 | [0048-rotate-image](https://github.com/Kunal9122/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/Kunal9122/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Kunal9122/leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0223-rectangle-area](https://github.com/Kunal9122/leetcode/tree/main/0223-rectangle-area/) | Medium |
 | [0509-fibonacci-number](https://github.com/Kunal9122/leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Kunal9122/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/Kunal9122/leetcode/tree/main/2177-find-three-consecutive-integers-that-sum-to-a-given-number/) | Medium |
@@ -416,4 +417,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0085-maximal-rectangle](https://github.com/Kunal9122/leetcode/tree/main/0085-maximal-rectangle/) | Hard |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0223-rectangle-area](https://github.com/Kunal9122/leetcode/tree/main/0223-rectangle-area/) | Medium |
 <!---LeetCode Topics End-->
